@@ -1,0 +1,41 @@
+ItemID,ChainID,ItemName,Description,Price,Calories
+1,1,Big Mac,"Two all-beef patties, special sauce, lettuce, cheese, pickles, onions on a sesame seed bun",5.99,540
+2,1,McChicken,"Crispy chicken patty, lettuce, and mayo on a sesame seed bun",3.49,400
+3,2,Whopper,"Flame-broiled beef patty, tomatoes, lettuce, mayo, ketchup, pickles, and onions on a sesame seed bun",6.49,677
+4,2,Chicken Fries,Breaded chicken shaped like fries,2.99,320
+5,3,Spicy Chicken Sandwich,"Spicy breaded chicken, pickles, and spicy mayo on a brioche bun",5.79,520
+6,3,Original Chicken Sandwich,"Breaded chicken, lettuce, and mayo on a sesame seed bun",4.99,440
+7,4,Classic Roast Beef,Thinly sliced roast beef on a sesame seed bun,6.29,360
+8,4,Curly Fries,Seasoned curly fries,3.19,410
+9,5,Double Stack,"Two beef patties, cheese, lettuce, tomato, and sauce",4.49,430
+10,5,Frosty,Frozen dairy dessert,2.49,340
+11,6,Pepperoni Pizza,Pizza with pepperoni,15.0,2200
+12,6,Breadsticks,Garlic breadsticks,5.0,400
+13,7,Burrito Supreme,"Beef, beans, cheese, sour cream, tomatoes, and onions in a flour tortilla",4.99,380
+14,7,Crunchwrap Supreme,"Beef, nacho cheese sauce, lettuce, tomato, and sour cream wrapped in a grilled tortilla",5.49,530
+15,8,Original Recipe Chicken,Classic fried chicken,3.99,200
+16,8,Mashed Potatoes,Mashed potatoes with gravy,2.49,120
+17,9,Sweet and Sour Chicken,Chicken with sweet and sour sauce,8.99,600
+18,9,Fried Rice,Rice fried with vegetables and eggs,4.99,300
+19,10,Steak,Grilled steak,15.99,800
+20,10,Baked Potato,Baked potato with butter and sour cream,4.99,300
+21,11,Margherita Pizza,"Pizza with tomato sauce, mozzarella, and basil",12.99,1800
+22,11,Garlic Knots,Garlic knots with marinara sauce,6.99,500
+23,12,Chicken Caesar Salad,"Romaine lettuce, grilled chicken, parmesan cheese, and croutons with Caesar dressing",9.99,400
+24,12,Pasta Salad,Pasta with vegetables and vinaigrette dressing,7.99,300
+25,13,Chocolate Shake,Chocolate milkshake,4.49,500
+26,13,Vanilla Shake,Vanilla milkshake,4.49,450
+27,14,Iced Coffee,Iced coffee with milk and sugar,3.49,150
+28,14,Hot Chocolate,Hot chocolate with whipped cream,3.99,250
+29,15,Apple Pie,Apple pie with cinnamon,2.99,300
+30,15,Chocolate Chip Cookie,Chocolate chip cookie,1.99,150
+31,16,Lobster Roll,Lobster meat on a toasted roll,25.0,600
+32,16,Clam Chowder,Creamy clam chowder,8.0,400
+33,17,Grilled Salmon,Grilled salmon with lemon butter sauce,18.0,700
+34,17,Mashed Sweet Potatoes,Mashed sweet potatoes with cinnamon,6.0,300
+35,18,Chicken Tikka Masala,Chicken in a creamy tomato sauce,14.0,800
+36,18,Naan Bread,Indian flatbread,4.0,200
+37,19,Sushi Platter,Assorted sushi rolls,20.0,1000
+38,19,Miso Soup,Miso soup with tofu and seaweed,5.0,100
+39,20,Pho,Vietnamese noodle soup,12.0,600
+40,20,Spring Rolls,Fresh spring rolls with peanut sauce,7.0,300

@@ -1,0 +1,41 @@
+LocationID,ChainID,Address,City,State,ZipCode
+1,1,123 Main St,Chicago,IL,60601
+2,2,456 Oak Ave,New York,NY,10001
+3,3,789 Pine Ln,Los Angeles,CA,90001
+4,4,321 Elm Rd,Houston,TX,77001
+5,5,654 Maple Dr,Phoenix,AZ,85001
+6,6,987 Cedar Ct,Philadelphia,PA,19101
+7,7,246 Birch St,San Antonio,TX,78201
+8,8,135 Willow Way,San Diego,CA,92101
+9,9,864 Cherry Ave,Dallas,TX,75201
+10,10,573 Oak St,San Jose,CA,95101
+11,11,291 Pine Ln,Austin,TX,73301
+12,12,748 Elm Rd,Jacksonville,FL,32201
+13,13,369 Maple Dr,Fort Worth,TX,76101
+14,14,912 Cedar Ct,Columbus,OH,43001
+15,15,485 Birch St,Charlotte,NC,28201
+16,16,108 Willow Way,San Francisco,CA,94101
+17,17,621 Cherry Ave,Indianapolis,IN,46201
+18,18,357 Oak St,Seattle,WA,98101
+19,19,894 Pine Ln,Denver,CO,80201
+20,20,513 Elm Rd,Washington,DC,20001
+21,21,249 Maple Dr,Boston,MA,02101
+22,22,786 Cedar Ct,El Paso,TX,79901
+23,23,412 Birch St,Detroit,MI,48201
+24,24,951 Willow Way,Nashville,TN,37201
+25,25,687 Cherry Ave,Portland,OR,97201
+26,26,324 Oak St,Oklahoma City,OK,73101
+27,27,852 Pine Ln,Las Vegas,NV,89101
+28,28,591 Elm Rd,Baltimore,MD,21201
+29,29,168 Maple Dr,Louisville,KY,40201
+30,30,735 Cedar Ct,Milwaukee,WI,53201
+31,31,471 Birch St,Albuquerque,NM,87101
+32,32,908 Willow Way,Tucson,AZ,85701
+33,33,645 Cherry Ave,Fresno,CA,93701
+34,34,281 Oak St,Sacramento,CA,95814
+35,35,819 Pine Ln,Kansas City,MO,64101
+36,36,567 Elm Rd,Mesa,AZ,85201
+37,37,129 Maple Dr,Atlanta,GA,30301
+38,38,765 Cedar Ct,Omaha,NE,68101
+39,39,402 Birch St,Raleigh,NC,27601
+40,40,941 Willow Way,Long Beach,CA,90802
